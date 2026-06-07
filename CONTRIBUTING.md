@@ -1,6 +1,6 @@
 # Contributing to Navfolio
 
-Languages: English | [简体中文](#简体中文)
+Languages: English | [Español](#espanol)
 
 Navfolio is a quiet Astro starter for personal publishing. Contributions should keep the project readable, lightweight, and easy to maintain.
 
@@ -42,32 +42,32 @@ Maintainers review for project fit, scope, build health, reading comfort, mobile
 
 ---
 
-<a id="简体中文"></a>
+<a id="espanol"></a>
 
-# 参与贡献
+# Contribuir
 
-Navfolio 是一个安静的 Astro 个人发布空间 starter。贡献应当保持项目可读、轻量、容易维护。
+Navfolio es un starter tranquilo de Astro para publicación personal. Las contribuciones deben mantener el proyecto legible, ligero y fácil de mantener.
 
-## 先讨论
+## Conversar primero
 
-非微小改动请先开 issue，再开始写 PR。Issue 里请把这些点说清楚：
+Abre un issue antes de empezar cualquier PR que no sea trivial. En ese issue, deja claros estos puntos:
 
-- 会改哪个页面、组件、配置字段或内容工作流；
-- 这个改动解决了哪个真实使用场景；
-- 它是否会影响视觉、路由、schema、依赖或已有用户配置；
+- qué página, componente, campo de configuración o flujo de contenido va a cambiar;
+- qué caso de uso real queda desbloqueado o mejora con el cambio;
+- si afecta visuales, rutas, schemas, dependencias o configuración existente de usuarios;
 
-错别字、失效链接和很小的文档修正可以直接开 PR。
+Las erratas, enlaces rotos y correcciones pequeñas de documentación pueden ir directamente a un PR.
 
-## PR 规则
+## Reglas para PR
 
-- 除非是很小的修正，否则 PR 需要链接 issue。
-- 一个 PR 只解决一个清晰的问题。
-- 使用 Bun，并沿用现有 Astro、TypeScript、内容集合和 CSS token 写法。
-- 未在 issue 中确认前，不要新增依赖、大范围重构或视觉改版。
-- UI 改动请附截图。
-- 行为或配置变化时，请同步更新文档。
+- Enlaza el issue salvo que el PR sea una corrección mínima.
+- Mantén el diff enfocado en un solo problema claro.
+- Usa Bun y sigue los patrones existentes de Astro, TypeScript, colecciones de contenido y tokens CSS.
+- No agregues dependencias, refactors amplios ni rediseños visuales sin acuerdo previo en el issue.
+- Incluye capturas de pantalla para cambios de UI.
+- Actualiza la documentación cuando cambien el comportamiento o la configuración.
 
-## 本地检查
+## Comprobaciones locales
 
 ```sh
 bun install
@@ -76,10 +76,10 @@ bun run build
 bun run format:check
 ```
 
-只有依赖缺失或变化时才运行 `bun install`。涉及代码、路由、schema 或配置的有效改动，提交前请运行 `bun run build`。
+Ejecuta `bun install` solo cuando falten dependencias o hayan cambiado. Para cambios relevantes de código, rutas, schemas o configuración, ejecuta `bun run build` antes de enviar.
 
-我们同样也配置了 `pre-commit` 工具来帮助您不要忘记这些检查。
+También configuramos la herramienta `pre-commit` para ayudarte a no olvidar estas comprobaciones.
 
 ## Review
 
-维护者会关注项目契合度、改动范围、构建状态、阅读舒适度、移动端表现和维护成本。如果想法只适合个人 fork，或实现超出 issue 中确认的范围，PR 可能会被关闭。
+Las personas mantenedoras revisan el encaje con el proyecto, el alcance, el estado de build, la comodidad de lectura, el comportamiento móvil y el costo de mantenimiento. Un PR puede cerrarse si la idea solo encaja en un fork personal o si la implementación se expande más allá de lo acordado en el issue.

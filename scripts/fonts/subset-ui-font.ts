@@ -136,11 +136,15 @@ for (const file of lightweightContentFiles) {
 }
 
 const uiChars = [...chars].sort((a, b) => a.codePointAt(0)! - b.codePointAt(0)!).join('');
-if (!uiChars) throw new Error('No CJK UI characters were found for font subsetting.');
 
 mkdirSync(join(projectRoot, 'scripts/fonts'), { recursive: true });
 mkdirSync(join(projectRoot, 'public/fonts'), { recursive: true });
 writeFileSync(uiCharsPath, `${uiChars}\n`, 'utf8');
+
+if (!uiChars) {
+  console.log('No CJK UI characters were found; skipped font subsetting.');
+  process.exit(0);
+}
 
 if (!existsSync(sourceFontPath)) {
   throw new Error(

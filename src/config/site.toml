@@ -1,10 +1,10 @@
 [config.site]
-title = "navfolio"
+title = "Julieta Almada"
 description = "A personal navigation portfolio starter built with Astro."
-pageTitle = "navfolio | Digital Publication Space"
+pageTitle = "Julieta Almada"
 pageDescription = "A calm AI-native personal publication space for notes, links, and writing."
 repository = "https://github.com/dodolalorc/astro-navfolio"
-footerNote = "Released as an open-source starter."
+footerNote = "Docente, psicopedagoga especialista en salud mental."
 
 [config.vibe]
 showTrail = true
@@ -48,7 +48,7 @@ emit_metadata = "0"
 input_position = "top"
 light_theme = "light"
 dark_theme = "dark"
-lang = "zh-CN"
+lang = "es"
 loading = "lazy"
 
 [config.comments.utterances]
@@ -59,7 +59,7 @@ theme = "github-light"
 
 [config.comments.waline]
 server_url = ""
-lang = "zh-CN"
+lang = "es"
 dark = "html.dark"
 pageview = true
 comment = true
@@ -114,9 +114,9 @@ body = [
   "The name combines \"Navigation\" and \"Portfolio\".",
   "Navfolio prioritizes lightweight organization, seamless reading, and developer-friendly aesthetics.",
   "It’s less a resume than a personal OS for your ideas, projects, notes, and online presence.",
-  "这个名字融合了“导航”与“作品集”。",
-  "Navfolio 专注于轻量级组织、流畅的阅读体验，以及对开发者友好的美学设计。",
-  "它不像一份简历，更像是一个属于你自己的个人操作系统——承载想法、项目、笔记与网络足迹。",
+  "El nombre combina \"navegación\" y \"portfolio\".",
+  "Navfolio se centra en la organización ligera, una lectura fluida y una estética amigable para desarrolladores.",
+  "Más que un currículum, es un sistema operativo personal para tus ideas, proyectos, notas y presencia en línea.",
 ]
 image = "/images/logo-cat.png"
 

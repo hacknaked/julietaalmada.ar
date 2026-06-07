@@ -14,7 +14,7 @@ const categories = getAllCategories(await getCollection('blog', ({ data }) => !d
 ---
 
 <!doctype html>
-<html lang="zh-CN" data-palette={palette}>
+<html lang="es" data-palette={palette}>
   <head>
     <BaseHead title={`${site.title} | Categories`} description={site.description} />
     <style>
@@ -62,8 +62,8 @@ const categories = getAllCategories(await getCollection('blog', ({ data }) => !d
       <BackLink href="/blog/" label="Back to blog" />
       <header class="archive-hero archive-header-shared page-header-spacing">
         <div class="archive-header-main">
-          <p class="archive-kicker">Browse notes</p>
-          <h1 class="archive-title">Categories</h1>
+          <p class="archive-kicker">Buscar artículos</p>
+          <h1 class="archive-title">Categorías</h1>
         </div>
         <p class="archive-note">
           A quiet index of recurring topics, gathered from article frontmatter.

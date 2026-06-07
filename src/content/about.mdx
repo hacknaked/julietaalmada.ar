@@ -1,6 +1,6 @@
 ---
-title: '关于 navfolio'
-description: '一个安静的 Astro 个人发布空间，用于整合主页、博客、项目文档、Vibe 短记录、搜索和评论系统。'
+title: 'Acerca de navfolio'
+description: 'Un espacio tranquilo de publicación personal en Astro para integrar inicio, blog, documentación de proyectos, notas breves Vibe, búsqueda y comentarios.'
 date: '2026-05-01T00:00:00+08:00'
 draft: false
 showHeroImage: false
@@ -17,71 +17,71 @@ sidebar:
 
 import FriendLinkCard from '../components/mdx/FriendLinkCard.astro';
 
-navfolio 是一个轻量的个人发布起点，适合想把个人资料、常用链接、项目笔记、长文写作和短记录集中到同一处的人。
+navfolio es un punto de partida ligero para publicación personal, pensado para quienes quieren reunir perfil, enlaces frecuentes, notas de proyectos, escritura larga y registros breves en un mismo lugar.
 
-它把个人网站从“静态简历页”转向“可阅读的内容操作面板”：既是公开思考的笔记本，也是身份入口的轻量索引，同时还是可长期积累的写作归档空间。
+Convierte un sitio personal, antes visto como una "página de currículum estática", en un panel de contenido legible: un cuaderno para pensar en público, un índice ligero de identidad y un archivo de escritura que puede crecer con el tiempo.
 
-如果这个项目对你有帮助，欢迎在 GitHub 仓库点一个 star：[dodolalorc/astro-navfolio](https://github.com/dodolalorc/astro-navfolio)。
+Si este proyecto te resulta útil, puedes dejar una estrella en el repositorio de GitHub: [dodolalorc/astro-navfolio](https://github.com/dodolalorc/astro-navfolio).
 
-## 这个空间适合做什么
+## Para qué sirve este espacio
 
-你可以在这里沉淀长期笔记、文章草稿、项目记录、生活片段，以及那些原本会分散在多个主页与仓库里的上下文信息。
+Aquí puedes conservar notas de largo plazo, borradores de artículos, registros de proyectos, fragmentos de vida y todo ese contexto que normalmente queda disperso entre varias páginas y repositorios.
 
-默认内容是示例数据。替换 starter 内容时，通常优先编辑这些位置：
+El contenido inicial es de ejemplo. Al reemplazar el contenido del starter, normalmente conviene empezar por estos lugares:
 
-- `src/config/site.toml`：站点标题、作者资料、导航、首页、主题、搜索和评论配置。
-- `src/content/blog/`：长文、教程和模块使用手册。
-- `src/content/projects/`：项目入口和项目文档。
-- `src/content/vibe/`：更短、更即时的记录。
-- `src/content/about.mdx`：当前这个关于页面。
+- `src/config/site.toml`: título del sitio, perfil del autor, navegación, inicio, tema, búsqueda y comentarios.
+- `src/content/blog/`: artículos largos, tutoriales y guías de módulos.
+- `src/content/projects/`: entrada de proyectos y documentación.
+- `src/content/vibe/`: registros más breves e inmediatos.
+- `src/content/about.mdx`: esta página Acerca de.
 
-## 它是如何构建的
+## Cómo está construido
 
-项目采用 Astro-first、内容驱动、默认静态输出的方式。你可以直接编辑 Markdown 和 MDX 内容，将其渲染为文章页面，并部署到 GitHub Pages、Vercel、Netlify、Cloudflare Pages，或任何支持 Astro 构建的平台。
+El proyecto adopta un enfoque Astro-first, guiado por contenido y con salida estática por defecto. Puedes editar directamente contenido Markdown y MDX, renderizarlo como páginas de artículo y desplegarlo en GitHub Pages, Vercel, Netlify, Cloudflare Pages o cualquier plataforma compatible con builds de Astro.
 
-视觉语言刻意保持克制：结构柔和、界面低噪、排版可读，交互也以轻量为主，服务阅读而不打断阅读。
+El lenguaje visual se mantiene deliberadamente sobrio: estructura suave, interfaz de bajo ruido, tipografía legible e interacciones ligeras al servicio de la lectura.
 
-## 当前支持的模块
+## Módulos disponibles
 
-- 内容集合：博客、项目、About 和 Vibe 都由 Astro Content Collection 管理。
-- 全文搜索：Pagefind 负责构建静态搜索索引，支持 `Ctrl+K` / `Cmd+K`。
-- 评论系统：可在 giscus、utterances、Waline 和关闭状态之间切换。
-- 主题色盘：站点维护者可以在 `site.toml` 中选择内置色盘。
-- MDX 组件：支持友链卡片、长图、轮播和可缩放图片等内容组件。
-- RSS / Sitemap：构建时自动生成，适合静态站点发布。
+- Colecciones de contenido: Blog, Projects, About y Vibe se gestionan con Astro Content Collection.
+- Búsqueda de texto completo: Pagefind construye el índice estático y admite `Ctrl+K` / `Cmd+K`.
+- Sistema de comentarios: permite alternar entre giscus, utterances, Waline y estado desactivado.
+- Paletas de tema: la persona que mantiene el sitio puede elegir paletas integradas desde `site.toml`.
+- Componentes MDX: admite tarjetas de enlaces amigos, imágenes largas, carruseles e imágenes con zoom.
+- RSS / Sitemap: se generan automáticamente en build, ideal para publicación estática.
 
-## 相关链接
+## Enlaces relacionados
 
 <FriendLinkCard
   items={[
     {
-      name: '主题作者：哆哆啦',
+      name: 'Autor del tema: Dodolalorc',
       url: 'https://dodolalorc.cn/',
-      bio: '项目作者的个人主页',
+      bio: 'Página personal del autor del proyecto',
       avatar: 'https://avatars.githubusercontent.com/u/114007020?v=4',
     },
     {
       name: 'Astro',
       url: 'https://astro.build/',
-      bio: 'Navfolio 的静态站点框架',
+      bio: 'Framework estático usado por Navfolio',
       avatar: 'https://astro.build/assets/press/astro-icon-light-gradient.svg',
     },
     {
       name: 'Bun',
       url: 'https://bun.com/',
-      bio: '项目使用的运行时和包管理工具',
+      bio: 'Runtime y gestor de paquetes usado por el proyecto',
       avatar: 'https://bun.com/favicon.ico',
     },
     {
       name: 'Starlight',
       url: 'https://starlight.astro.build/',
-      bio: 'Astro 官方文档主题，也是搜索方案的重要参考',
+      bio: 'Tema oficial de documentación de Astro y referencia clave para la búsqueda',
       avatar: 'https://starlight.astro.build/_astro/hero-star.CRrHICv4_Z1lBjS1.webp',
     },
     {
       name: 'giscus',
-      url: 'https://giscus.app/zh-CN',
-      bio: '基于 GitHub Discussions 的评论系统',
+      url: 'https://giscus.app/es',
+      bio: 'Sistema de comentarios basado en GitHub Discussions',
       avatar: 'https://giscus.app/favicon.ico',
     },
   ]}
